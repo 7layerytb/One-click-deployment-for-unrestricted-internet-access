@@ -3,7 +3,7 @@
 
 ![Static Badge](https://img.shields.io/badge/OS_Linux-blue?style=flat&logo=linux&logoColor=white&logoSize=auto&color=blue)
 
-本项目只适配debian13系统，一件封装s-ui容器并自动化部署vless-reality、hysteria2 、anytls-reality、tuic四种协议的节点。其他系统若需求则需要通过以下方式联系：tg:@GusCallmejack
+本项目只适配debian13系统，一件封装s-ui容器并自动化部署vless-reality、hysteria2 、anytls-reality、tuic四种协议的节点。若需要其他系统版本以及增加安全层面的优化通过以下方式联系：tg:@GusCallmejack
 
 #### Tested(已测试的环境):
 - 破云:
