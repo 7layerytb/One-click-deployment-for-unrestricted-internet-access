@@ -52,3 +52,8 @@ docker run -itd \
             --name mysui  --cap-add=NET_ADMIN  --restart=unless-stopped sui:v2
 cp my.db /data/db/s-ui.db
 echo -e  "\n++++++docker++++++\n"
+echo "请按照以下地址访问"
+myip=$(wget -qO- https://api.ipify.org; echo)
+echo "url:   http://$myip:2095/app"
+echo "username:    admin"
+echo "password:    admin"
