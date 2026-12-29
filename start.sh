@@ -43,7 +43,7 @@ EOF
 sudo apt update
 sudo apt install -y  docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin  && systemctl start docker
 mkdir -p /data && mkdir -p /data/db && mkdir -p /data/cert
-docker load -i /root/sui.tar
+docker load -i ./sui.tar
 docker rm -f mysui
 docker run -itd \
             -p 2095:2095 -p 2096:2096 -p 32201:32201/tcp -p 32301:32301/udp -p 32401:32401/tcp -p 32501:32501/udp \
